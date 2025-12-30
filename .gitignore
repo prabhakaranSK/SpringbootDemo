@@ -1,0 +1,12 @@
+# IDEs
+.idea/
+.vscode/
+
+# Maven build
+target/
+
+# Environment files
+.env
+
+# Logs
+*.log
